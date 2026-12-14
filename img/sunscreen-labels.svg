@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 590" width="440" height="590" role="img" aria-label="How a US-market sunscreen label differs from a Korean-market label" font-family="-apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <rect width="440" height="590" fill="#f8f4f3"/>
+
+  <!-- US-market label -->
+  <rect x="10" y="10" width="420" height="275" rx="12" fill="#ffffff" stroke="#e8dfe2" stroke-width="2"/>
+  <text x="28" y="42" font-size="18" font-weight="700" fill="#1d1519">US-market label</text>
+  <text x="412" y="42" font-size="13" fill="#6a5f64" text-anchor="end">Example</text>
+
+  <rect x="28" y="56" width="384" height="34" rx="6" fill="#f1eaec"/>
+  <text x="40" y="79" font-size="16" font-weight="700" fill="#1d1519">Broad Spectrum SPF 50</text>
+
+  <rect x="28" y="102" width="384" height="124" fill="#ffffff" stroke="#1d1519" stroke-width="2"/>
+  <text x="38" y="126" font-size="17" font-weight="800" fill="#1d1519">Drug Facts</text>
+  <line x1="28" y1="136" x2="412" y2="136" stroke="#1d1519" stroke-width="2"/>
+  <text x="38" y="156" font-size="14" font-weight="700" fill="#1d1519">Active ingredients</text>
+  <text x="402" y="156" font-size="14" font-weight="700" fill="#1d1519" text-anchor="end">Purpose</text>
+  <g font-size="14" fill="#1d1519">
+    <text x="38" y="177">Avobenzone 3%</text><text x="402" y="177" text-anchor="end">Sunscreen</text>
+    <text x="38" y="196">Homosalate 10%</text><text x="402" y="196" text-anchor="end">Sunscreen</text>
+    <text x="38" y="215">Octisalate 5%</text><text x="402" y="215" text-anchor="end">Sunscreen</text>
+  </g>
+
+  <text x="28" y="252" font-size="15" fill="#6b2a45" font-weight="700">Look for:</text>
+  <text x="28" y="272" font-size="15" fill="#6a5f64">a Drug Facts box and "Broad Spectrum"</text>
+
+  <!-- Korean-market label -->
+  <rect x="10" y="305" width="420" height="275" rx="12" fill="#ffffff" stroke="#e8dfe2" stroke-width="2"/>
+  <text x="28" y="337" font-size="18" font-weight="700" fill="#1d1519">Korean-market label</text>
+  <text x="412" y="337" font-size="13" fill="#6a5f64" text-anchor="end">Example</text>
+
+  <rect x="28" y="351" width="384" height="34" rx="6" fill="#f1eaec"/>
+  <text x="40" y="374" font-size="16" font-weight="700" fill="#1d1519">SPF50+ PA++++</text>
+
+  <text x="28" y="410" font-size="14" font-weight="700" fill="#1d1519">Ingredients</text>
+  <g font-size="13.5" fill="#1d1519">
+    <text x="28" y="431">Water, Dibutyl Adipate, Propanediol,</text>
+    <text x="28" y="450" font-weight="700">Diethylamino Hydroxybenzoyl Hexyl Benzoate,</text>
+    <text x="28" y="469" font-weight="700">Ethylhexyl Triazone,</text>
+    <text x="28" y="488" font-weight="700">Methylene Bis-Benzotriazolyl</text>
+    <text x="28" y="507" font-weight="700">Tetramethylbutylphenol, ...</text>
+  </g>
+
+  <text x="28" y="545" font-size="15" fill="#6b2a45" font-weight="700">Look for:</text>
+  <text x="28" y="565" font-size="15" fill="#6a5f64">a PA rating and no Drug Facts box</text>
+</svg>
