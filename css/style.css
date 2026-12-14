@@ -228,3 +228,8 @@ figcaption { font-size: 0.85rem; color: var(--muted); margin-top: 10px; text-ali
 /* Photo credits for licensed stock photos */
 .photo-credit { margin: -26px 0 32px; font-size: 0.8rem; color: var(--muted); text-align: right; }
 .photo-credit a, figcaption a { color: var(--muted); }
+.aff-note { font-size: 0.82rem; color: var(--muted); margin: -16px 0 28px; }
+.aff-note a { color: var(--muted); }
+.shop { margin: 4px 0 28px; }
+.shop a { display: inline-block; font-size: 0.85rem; font-weight: 600; text-decoration: none; border: 1px solid var(--accent); border-radius: 999px; padding: 7px 16px; margin: 0 8px 8px 0; }
+.shop a:hover { background: var(--accent); color: var(--accent-ink); }
