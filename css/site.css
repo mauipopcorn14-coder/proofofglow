@@ -35,8 +35,8 @@ h2 { font-size: calc(clamp(1.9rem, 3.4vw, 2.7rem) * var(--dscale)); }
 .credit { font-size: .82rem; color: var(--muted); margin-top: 10px; } .credit a { color: inherit; }
 .sec { padding-top: 88px; } .sec h2 { margin-bottom: 32px; }
 .picks, .ingr, .links, .rel { list-style: none; margin: 0; padding: 0; }
-.picks { display: grid; grid-template-columns: repeat(6, 1fr); gap: 48px 24px; }
-.picks li { grid-column: span 2; } .picks li:nth-child(-n+2) { grid-column: span 3; }
+.picks { display: grid; grid-template-columns: repeat(12, 1fr); gap: 48px 24px; }
+.picks li { grid-column: span 3; } .picks li:nth-child(-n+2) { grid-column: span 6; }
 .picks img { aspect-ratio: 1; } .picks li:nth-child(-n+2) img { aspect-ratio: 4 / 3; }
 .picks img, .ingr img { width: 100%; object-fit: cover; }
 .picks a, .ingr a { color: inherit; text-decoration: none; display: block; }
@@ -93,7 +93,7 @@ th, td { border-bottom: 1px solid var(--line); padding: 13px 16px 13px 0; text-a
   body { font-size: 17px; } .wrap { padding-left: 20px; padding-right: 20px; } .site-header .wrap { padding-top: 18px; padding-bottom: 12px; } .site-nav { gap: 0 17px; } .site-nav a { font-size: .95rem; }
   .hero, .split, .split.flip { grid-template-columns: minmax(0, 1fr); min-height: 0; } .hero img, .split img { position: static; height: auto; aspect-ratio: 5 / 4; } .split.flip figure { order: 0; }
   .hero-copy, .split > div { padding: 32px 20px 40px !important; } .hero p { margin: 16px 0 24px; } .split { margin-top: 68px; } .sec { padding-top: 60px; } .sec h2 { margin-bottom: 22px; }
-  .picks { grid-template-columns: 1fr 1fr; gap: 28px 14px; } .picks li, .picks li:nth-child(2) { grid-column: auto; } .picks li:first-child { grid-column: 1 / -1; } .picks li:nth-child(2) img { aspect-ratio: 1; }
+  .picks { grid-template-columns: 1fr 1fr; gap: 28px 14px; } .picks li { grid-column: auto; } .picks li:nth-child(-n+2) { grid-column: 1 / -1; }
   .ingr { grid-template-columns: 1fr 1fr; gap: 26px 14px; } .ingr img { aspect-ratio: 1; } .picks h3, .ingr h3 { font-size: calc(1.2rem * var(--dscale)); margin-top: 12px; } .picks p, .ingr p { font-size: .95rem; line-height: 1.4; }
   .about { padding-top: 64px; }
   .g-head { padding-top: 16px; padding-bottom: 24px; } .lead { padding: 0; } .answer { padding: 26px 20px 28px; } .answer p { font-size: 1.05rem; } .photo-credit { padding: 0 20px; } .shop a { gap: 12px; } .shop a::after { padding: 10px 14px; }
